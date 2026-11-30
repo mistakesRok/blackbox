@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "blackbox",
   "displayName": "Blackbox",
-  "version": "0.1.0",
-  "description": "Forensic flight-data recorder for reducing Google Antigravity sessions into evidence used to identify failure modes and develop precise mitigation policies.",
+  "version": "0.1.1",
+  "description": "Parses Google Antigravity JSONL session transcripts into a searchable, hash-chained ledger of user requests, anomaly signals, nearby response context, and final states for failure analysis and mitigation-policy development.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Use Blackbox to investigate a past Antigravity failure",

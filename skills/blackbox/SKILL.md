@@ -1,15 +1,18 @@
 ---
 name: blackbox
 description: >-
-  Extracts forensic failure signals from Google Antigravity JSONL sessions with
-  blackbox.py, then helps the user determine failure modes and possible mitigation
-  policies. Use for `/blackbox`, historical Antigravity incident diagnosis,
-  cross-session failure analysis, or evidence-backed agent-policy work.
+  Parses Google Antigravity JSONL session transcripts into a searchable ledger of
+  user requests, anomaly signals, nearby response context, and final states, then
+  helps the user compare incidents and develop evidence-backed mitigation policies.
+  Use for `/blackbox`, historical Antigravity incident diagnosis, cross-session
+  failure analysis, or agent-policy work grounded in past sessions.
 ---
 
 # Blackbox Forensic Policy Synthesis Skill
 
 Use this workflow to investigate historical Antigravity agent failures via [blackbox.py](./scripts/blackbox.py), then review the evidence and discuss possible mitigation policies with the user.
+
+Conceptually, Blackbox acts as a forensic flight-data recorder for Antigravity sessions: it preserves the evidence needed to reconstruct failures without carrying the full operational noise of every transcript.
 
 > Blackbox reduces high-volume agent transcripts into high-signal forensic evidence so users can isolate behaviors they want to mitigate, determine whether a specific failure is isolated or symptomatic of a deeper systemic flaw, and formulate appropriately scoped, evidence-backed global policies that address the true cause without overfitting or overcorrecting.
 

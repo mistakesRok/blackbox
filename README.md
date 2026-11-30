@@ -2,7 +2,7 @@
 
 > Blackbox reduces high-volume agent transcripts into high-signal forensic evidence so users can isolate behaviors they want to mitigate, determine whether a specific failure is isolated or symptomatic of a deeper systemic flaw, and formulate appropriately scoped, evidence-backed global policies that address the true cause without overfitting or overcorrecting.
 
-Blackbox is a local forensic policy-engineering system for Antigravity agent transcripts. It uses Python to parse JSONL session logs into compact incident analyses, then stores those analyses—not the original transcripts—in a searchable incident ledger designed to answer one practical question:
+Blackbox is a local forensic policy-engineering system for Antigravity agent transcripts. Conceptually, it acts as a flight-data recorder for agent execution. It uses Python to parse JSONL session logs into compact incident analyses, then stores those analyses—not the original transcripts—in a searchable incident ledger designed to answer one practical question:
 
 **What failure mode does the evidence support, and what policy might prevent it from recurring?**
 
@@ -176,4 +176,4 @@ Transcripts and `blackbox.json` can contain private prompts, local paths, tool o
 
 ## Project status
 
-Blackbox targets Antigravity JSONL transcripts and optionally reads the local conversation summaries database for session titles, dates, and workspace metadata. Version 0.1.0 packages the CLI and operating workflow as an Antigravity-native plugin. Its public tests cover ledger recording, search, retrieval, and chain verification; the private historical corpus and its original golden validation suite are not distributed.
+Blackbox targets Antigravity JSONL transcripts and optionally reads the local conversation summaries database for session titles, dates, and workspace metadata. Version 0.1.1 packages the CLI and operating workflow as an Antigravity-native plugin. Its public tests cover ledger recording, search, retrieval, and chain verification; the private historical corpus and its original golden validation suite are not distributed.
