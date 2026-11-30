@@ -1,0 +1,49 @@
+name: Bug report
+description: Report reproducible Blackbox behavior that appears incorrect
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not upload raw transcripts, `blackbox.json`, credentials, private prompts, local paths, or unredacted failure traces. Use the smallest synthetic or thoroughly redacted reproduction possible.
+  - type: input
+    id: blackbox-version
+    attributes:
+      label: Blackbox version
+      placeholder: v0.1.1 or a commit SHA
+    validations:
+      required: true
+  - type: input
+    id: antigravity-version
+    attributes:
+      label: Antigravity version and surface
+      placeholder: Version plus App, CLI, or IDE
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Operating system and Python version
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic or redacted reproduction
+      description: Include the minimum commands and synthetic data needed to reproduce the problem.
+    validations:
+      required: true

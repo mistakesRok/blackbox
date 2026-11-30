@@ -1,0 +1,29 @@
+name: Feature request
+description: Propose a focused improvement to the Antigravity forensic workflow
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private transcript content or ledger data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What Antigravity forensic-analysis problem should Blackbox solve?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or use case
+      description: Describe the recurring need using synthetic or redacted examples.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What observable result would make the improvement successful?
+    validations:
+      required: true
