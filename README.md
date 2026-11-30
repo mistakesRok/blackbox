@@ -1,6 +1,6 @@
 # Blackbox
 
-> Blackbox reduces high-volume agent transcripts into high-signal forensic evidence so users can isolate behaviors they want to mitigate, determine whether a specific failure is isolated or symptomatic of a deeper systemic flaw, and formulate appropriately scoped, evidence-backed global policies that address the true cause without overfitting or overcorrecting.
+> Blackbox reduces high-volume agent transcripts into high-signal forensic evidence so users can isolate behaviors they want to mitigate, determine whether a specific failure is isolated or symptomatic of a deeper systemic flaw, and formulate appropriately scoped, evidence-backed policies (`AGENTS.md` rules/instructions) that address the true cause without overfitting or overcorrecting.
 
 Blackbox is a local forensic policy-engineering system for Antigravity agent transcripts. Conceptually, it acts as a flight-data recorder for agent execution. It uses Python to parse JSONL session logs into compact incident analyses, then stores those analyses—not the original transcripts—in a searchable incident ledger designed to answer one practical question:
 
