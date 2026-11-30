@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "blackbox",
+  "displayName": "Blackbox",
+  "version": "0.1.0",
+  "description": "Forensic flight-data recorder for reducing Google Antigravity sessions into evidence used to identify failure modes and develop precise mitigation policies.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use Blackbox to investigate a past Antigravity failure",
+    "Search my Blackbox ledger for related incidents",
+    "Compare these incidents and discuss possible mitigation policies"
+  ],
+  "author": {
+    "name": "mistakes r ok",
+    "url": "https://github.com/mistakesrok"
+  },
+  "homepage": "https://github.com/mistakesrok/blackbox",
+  "repository": "https://github.com/mistakesrok/blackbox",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "forensics",
+    "agent-failures",
+    "transcripts",
+    "mitigation-policies"
+  ]
+}

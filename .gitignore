@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+# Local ledger and transcript-derived evidence may contain private data.
+blackbox.json
+transcript-percentage-evidence.json
+transcript-percentage-evidence.md
+
+# Local scratch and generated reports.
+scratch/
+*.log
+.coverage
+.pytest_cache/
+htmlcov/

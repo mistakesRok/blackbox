@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Blackbox</title>
+  <desc id="desc">A black flight recorder with a forensic signal trace.</desc>
+  <rect width="512" height="512" rx="96" fill="#111318"/>
+  <rect x="72" y="92" width="368" height="328" rx="48" fill="#1d2129" stroke="#f29f05" stroke-width="18"/>
+  <path d="M112 292h72l38-92 62 168 44-112h72" fill="none" stroke="#f7b733" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="384" cy="144" r="22" fill="#f7b733"/>
+</svg>
